@@ -8,6 +8,7 @@ I'm an **Artificial Intelligence & Machine Learning** undergraduate at **Symbios
 
 I enjoy working on projects involving data analysis, intelligent automation, predictive systems, and applied AI.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nemaan--shaikh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nemaan-shaikh/)
 [![GitHub](https://img.shields.io/badge/GitHub-Nemo1506-181717?logo=github&logoColor=white)](https://github.com/Nemo1506)
 [![Email](https://img.shields.io/badge/Email-shaikh.nemaan1510%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:shaikh.nemaan1510@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Pune%2C%20India-38bdf8)](#)
@@ -139,6 +140,7 @@ I enjoy working on projects involving data analysis, intelligent automation, pre
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nemaan%20Shaikh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nemaan-shaikh/)
 [![GitHub](https://img.shields.io/badge/GitHub-Nemo1506-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nemo1506)
 [![Email](https://img.shields.io/badge/Email-shaikh.nemaan1510%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikh.nemaan1510@gmail.com)
 
