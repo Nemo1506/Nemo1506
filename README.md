@@ -1,151 +1,187 @@
-<div align="center">
+# Nemaan Shaikh
 
-# Hey, I'm Nemaan Shaikh 👋
+### Data Analytics | Python Development | Artificial Intelligence & Machine Learning
 
-### AI/ML Developer · Data Science Enthusiast · Python Developer
+<p align="left">
+  <a href="https://github.com/Nemo1506">
+    <img src="https://img.shields.io/badge/GitHub-Nemo1506-181717?style=flat-square&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/nemaan-shaikh-286249389">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shaikh.nemaan1510@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail" alt="Email" />
+  </a>
+</p>
 
-I'm an **Artificial Intelligence & Machine Learning** undergraduate at **Symbiosis Institute of Technology, Pune**, interested in building practical, data-driven solutions using Python, machine learning, and modern software technologies.
+I'm an **Artificial Intelligence & Machine Learning** undergraduate at **Symbiosis Institute of Technology, Pune**, interested in transforming data into meaningful insights and building intelligent, data-driven applications.
 
-I enjoy working on projects involving data analysis, intelligent automation, predictive systems, and applied AI.
+My work combines Python development, data analysis, machine learning, visualization and AI-assisted application development. I enjoy working across the complete development process, from preparing and cleaning datasets to developing models, building dashboards and implementing practical solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nemaan--shaikh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nemaan-shaikh/)
-[![GitHub](https://img.shields.io/badge/GitHub-Nemo1506-181717?logo=github&logoColor=white)](https://github.com/Nemo1506)
-[![Email](https://img.shields.io/badge/Email-shaikh.nemaan1510%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:shaikh.nemaan1510@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Pune%2C%20India-38bdf8)](#)
-
-</div>
-
----
-
-## About Me
-
-- 🎓 **B.Tech in Artificial Intelligence & Machine Learning** (2024–2028) — *Symbiosis Institute of Technology, Pune*
-- 🐍 Strong interest in **Python, Data Science and Machine Learning**
-- 📊 Interested in **Data Analytics, Business Intelligence and Predictive Modelling**
-- 🤖 Exploring **Agentic AI, LLMs and intelligent automation**
-- 🚀 Building practical projects that solve real-world problems
+- 🎓 **B.Tech. Artificial Intelligence & Machine Learning (2024–2028)**
+- 🐍 Python-focused developer with an interest in Data Science
+- 📊 Interested in Data Analytics, Business Intelligence and Predictive Analytics
+- 🤖 Exploring Machine Learning, Deep Learning and Agentic AI
+- 🛠️ Interested in AI-assisted development, rapid prototyping and problem-solving
 - 📍 **Pune, Maharashtra, India**
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?logo=postgresql&logoColor=white)
+**Programming & Data Analysis**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-**Data Analytics & Visualization**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c)
+**Data Visualization & Business Intelligence**  
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**Database & Development**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **AI & Machine Learning**  
-![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5424)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?logo=googlegemini&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-DC244C)
-
-**Databases & Development Tools**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5424?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C?style=flat-square)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. StockSense AI
-**Autonomous Multi-Agent Inventory Intelligence & Demand Forecasting**
-- Multi-agent inventory intelligence and demand forecasting system.
-- Uses **LangGraph StateGraph** for agent orchestration.
-- Includes chronological forecasting, policy-based RAG and zero-trust guardrails.
+**Multi-Agent Inventory Intelligence & Demand Forecasting System**
 
-[📂 View Repository](https://github.com/Nemo1506/StockSense-AI)
+An intelligent inventory decision-support system combining data analytics, forecasting and multi-agent orchestration.
+- Integrated a retail inventory dataset containing **73,100 records**.
+- Implemented data validation, schema checking and preprocessing workflows.
+- Developed chronological demand forecasting using moving averages and **Ridge regression**.
+- Implemented inventory risk analysis, stockout assessment and replenishment calculations.
+- Designed a six-agent workflow using **LangGraph** with independent verification and correction mechanisms.
+- Integrated policy retrieval using TF-IDF-based RAG.
 
-### 2. TheImposterCheck
+**Tech Stack:** `Python` · `Pandas` · `Scikit-learn` · `LangGraph` · `Streamlit` · `Plotly`  
+[📂 View Project](https://github.com/Nemo1506/StockSense-AI)
+
+### 2. EcoSort AI
+**AI-Powered Waste Classification & Circular Material Intelligence**
+
+An AI-powered sustainability application designed to classify waste and provide intelligent waste-management recommendations.
+- Integrated and prepared a multi-class waste image dataset.
+- Developed a **MobileNetV2** transfer-learning pipeline.
+- Implemented explainable AI using **Grad-CAM** visualization.
+- Developed classification and material analysis workflows.
+- Designed a municipal waste-segregation rules engine supporting multiple regions.
+- Built an interactive **Streamlit** application.
+
+**Tech Stack:** `Python` · `PyTorch` · `MobileNetV2` · `Streamlit` · `Grad-CAM`  
+[📂 View Project](https://github.com/Nemo1506/ecosort-ai)
+
+### 3. TheImposterCheck
 **Multi-Modal AI Identity Verification & Digital Forensics**
-- AI-powered identity verification and digital forensics platform.
-- Combines computer vision, OCR, deep learning and signal analysis.
-- Uses **XGBoost**-based risk classification.
 
-[📂 View Repository](https://github.com/Nemo1506/TheImposterCheck)
+An AI-based platform for examining identity documents and media through multiple forensic analysis techniques.
+- Developed data-processing and feature-extraction workflows.
+- Integrated OCR and computer vision for document analysis.
+- Implemented image forensic techniques including **Error Level Analysis** and noise residual analysis.
+- Explored **EfficientNetB0** and **XGBoost**-based risk classification.
+- Developed a **FastAPI** backend and forensic analysis dashboard.
 
-### 3. EcoSort AI
-**AI-Based Intelligent Waste Classification**
-- An AI/ML project focused on intelligent waste classification.
-- Explores the application of machine learning to environmental challenges.
-
-[📂 View Repository](https://github.com/Nemo1506/ecosort-ai)
+**Tech Stack:** `Python` · `FastAPI` · `OpenCV` · `TensorFlow` · `Scikit-learn` · `XGBoost`  
+[📂 View Project](https://github.com/Nemo1506/TheImposterCheck)
 
 ### 4. ParkSpot+
-**Smart Parking Management System**
-- Smart parking platform for real-time parking availability and slot booking.
-- Built using **React** and **Node.js**.
-- Supports occupancy monitoring and parking operations.
+**Smart Parking Management & Analytics System**
 
-[📂 View Repository](https://github.com/Nemo1506/-ParkSpot-)
+A full-stack parking management application with operational analytics.
+- Developed parking availability and booking workflows.
+- Implemented vehicle-based parking selection and dynamic pricing.
+- Built an administrative dashboard for revenue and occupancy monitoring.
+- Integrated booking history and parking utilization information.
+
+**Tech Stack:** `React` · `Vite` · `Node.js` · `Express` · `JavaScript`  
+[📂 View Project](https://github.com/Nemo1506/-ParkSpot-)
 
 ### 5. MedVault
-**Cryptographically Secure Healthcare Records Management**
-- Secure healthcare records and Health ID management system.
-- Implements encryption, role-based access and secure authentication.
-- Built using **Java, JavaFX and MySQL**.
+**Secure Healthcare Records & Health-ID Management System**
 
-[📂 View Repository](https://github.com/Nemo1506/MedVault)
+A Java-based healthcare records application focused on secure data management.
+- Developed healthcare record management and database integration.
+- Implemented role-based access control and secure authentication.
+- Integrated **AES-based encryption**, **PBKDF2** and **BCrypt**.
+- Implemented audit logging and controlled document sharing.
 
-### 6. Voxora AI
-**Enterprise Autonomous Voice Intelligence Platform**
-- Real-time e-commerce voice agent with a **6-agent LangGraph** DAG, Qdrant/Hybrid RAG, PDF/DOCX policy upload, Kafka-compatible async workers, and 9 modular FastAPI microservices.
-- Includes hard in-call customer authentication, PII redaction, SHA-256 hash-chained audit logs, `29/29` passing tests, and an 8-metric evaluation engine.
+**Tech Stack:** `Java` · `JavaFX` · `MySQL` · `Cryptography`  
+[📂 View Project](https://github.com/Nemo1506/MedVault)
 
-[📂 View Repository](https://github.com/Nemo1506/voxora-ai)
+---
+
+## 💼 Project Contributions & Practical Experience
+
+*My practical experience comes from independent development and collaborative technical projects rather than formal company employment or internships.*
+
+**Data Analysis & Data Preparation**
+- Worked with structured datasets for data preparation, cleaning and preprocessing.
+- Contributed to validation of data, handling inconsistent records and preparing datasets for analysis and modelling.
+- Explored datasets to identify patterns and support data-driven workflows.
+
+**AI-Assisted Development & Rapid Prototyping**
+- Used AI-assisted development workflows to accelerate application prototyping and implementation.
+- Contributed to debugging, refining application logic and integrating different software components.
+- Worked on developing functional prototypes and improving existing project workflows.
+
+**Project Collaboration**
+- Collaborated with senior students on technical projects.
+- Contributed to data preprocessing and visualization tasks.
+- Supported implementation and refinement of project components.
+
+---
+
+## 🎯 Current Learning Focus
+
+- **Advanced SQL:** Joins, CTEs, Subqueries and Window Functions.
+- **Advanced Excel and Power BI** dashboard development.
+- **Exploratory Data Analysis** and Statistical Analysis.
+- **Predictive Analytics** and Machine Learning.
+- End-to-end **data analytics pipelines**.
+- **Agentic AI** and multi-agent systems.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-
-![Nemaan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nemo1506&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nemo1506&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nemo1506&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemo1506&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
 
 ---
 
-## 🎯 Current Focus
+## 🤝 Let's Connect
 
-- Strengthening **SQL, Excel and Power BI** for Data Analytics.
-- Exploring advanced **Python and machine learning** applications.
-- Building end-to-end **data analytics and predictive modelling** projects.
-- Exploring **Agentic AI and multi-agent architectures**.
-- Improving software engineering and problem-solving skills.
+I'm interested in connecting with people working in Data Analytics, Data Science, Machine Learning and AI development.
 
----
+- **GitHub:** https://github.com/Nemo1506
+- **LinkedIn:** https://linkedin.com/in/nemaan-shaikh-286249389
+- **Email:** [shaikh.nemaan1510@gmail.com](mailto:shaikh.nemaan1510@gmail.com)
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nemaan%20Shaikh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nemaan-shaikh/)
-[![GitHub](https://img.shields.io/badge/GitHub-Nemo1506-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nemo1506)
-[![Email](https://img.shields.io/badge/Email-shaikh.nemaan1510%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikh.nemaan1510@gmail.com)
-
-<br/>
-
-**Always learning. Always building. Simply Nemaan.**
-
-</div>
+<p align="center">
+  <i>Always learning. Always building. Simply Nemaan.</i>
+</p>
