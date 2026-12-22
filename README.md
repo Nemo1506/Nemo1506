@@ -78,7 +78,17 @@ A live, deployed road-monitoring web platform combining computer vision, geospat
 **Tech Stack:** `Python` · `FastAPI` · `OpenCV` · `PostgreSQL (PostGIS, pgvector)` · `Flutter` · `Docker`  
 [📂 View Project](https://github.com/Nemo1506/roadwatch-ai) · [🌐 Live Demo](https://roadwatch-ai-huv6.onrender.com)
 
-### 2. StockSense AI
+### 2. Voxora AI
+**Enterprise Autonomous Voice Intelligence Platform**
+
+Full-duplex AI voice agent platform for e-commerce customer support with multi-agent orchestration and observability.
+- Built **9 modular microservices** and **13 API contracts** with a **6-agent LangGraph orchestrator**, hybrid RAG (PDF/DOCX upload + citations), and Kafka-compatible event processing.
+- Includes adaptive conversational memory, tamper-evident audit chain, **29/29 passing tests**, and an automated **8-metric evaluation harness** (`RAG Recall@3: 100%`, `Hallucination Rate: 0%`).
+
+**Tech Stack:** `Python` · `FastAPI` · `LangGraph` · `RAG` · `Docker` · `SQLite / PostgreSQL`  
+[📂 View Project](https://github.com/Nemo1506/voxora-ai) · [🌐 Live Demo](https://voxora-ai-itoc.onrender.com)
+
+### 3. StockSense AI
 **Multi-Agent Inventory Intelligence & Demand Forecasting System**
 
 An intelligent inventory decision-support system combining data analytics, forecasting and multi-agent orchestration.
@@ -92,7 +102,7 @@ An intelligent inventory decision-support system combining data analytics, forec
 **Tech Stack:** `Python` · `Pandas` · `Scikit-learn` · `LangGraph` · `Streamlit` · `Plotly`  
 [📂 View Project](https://github.com/Nemo1506/StockSense-AI)
 
-### 3. EcoSort AI
+### 4. EcoSort AI
 **AI-Powered Waste Classification & Circular Material Intelligence**
 
 An AI-powered sustainability application designed to classify waste and provide intelligent waste-management recommendations.
@@ -106,7 +116,7 @@ An AI-powered sustainability application designed to classify waste and provide 
 **Tech Stack:** `Python` · `PyTorch` · `MobileNetV2` · `Streamlit` · `Grad-CAM`  
 [📂 View Project](https://github.com/Nemo1506/ecosort-ai)
 
-### 4. TheImposterCheck
+### 5. TheImposterCheck
 **Multi-Modal AI Identity Verification & Digital Forensics**
 
 An AI-based platform for examining identity documents and media through multiple forensic analysis techniques.
@@ -119,7 +129,7 @@ An AI-based platform for examining identity documents and media through multiple
 **Tech Stack:** `Python` · `FastAPI` · `OpenCV` · `TensorFlow` · `Scikit-learn` · `XGBoost`  
 [📂 View Project](https://github.com/Nemo1506/TheImposterCheck)
 
-### 5. ParkSpot+
+### 6. ParkSpot+
 **Smart Parking Management & Analytics System**
 
 A full-stack parking management application with operational analytics.
@@ -131,7 +141,7 @@ A full-stack parking management application with operational analytics.
 **Tech Stack:** `React` · `Vite` · `Node.js` · `Express` · `JavaScript`  
 [📂 View Project](https://github.com/Nemo1506/-ParkSpot-)
 
-### 6. MedVault
+### 7. MedVault
 **Secure Healthcare Records & Health-ID Management System**
 
 A Java-based healthcare records application focused on secure data management.
