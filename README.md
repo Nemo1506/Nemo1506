@@ -139,7 +139,7 @@ A full-stack parking management application with operational analytics.
 - Integrated booking history and parking utilization information.
 
 **Tech Stack:** `React` · `Vite` · `Node.js` · `Express` · `JavaScript`  
-[📂 View Project](https://github.com/Nemo1506/-ParkSpot-)
+[📂 View Project](https://github.com/Nemo1506/-ParkSpot-) · [🌐 Live Demo](https://parkspot-plus.onrender.com)
 
 ### 7. MedVault
 **Secure Healthcare Records & Health-ID Management System**
