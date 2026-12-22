@@ -100,7 +100,7 @@ An intelligent inventory decision-support system combining data analytics, forec
 - Integrated policy retrieval using TF-IDF-based RAG.
 
 **Tech Stack:** `Python` · `Pandas` · `Scikit-learn` · `LangGraph` · `Streamlit` · `Plotly`  
-[📂 View Project](https://github.com/Nemo1506/StockSense-AI)
+[📂 View Project](https://github.com/Nemo1506/StockSense-AI) · [🌐 Live Demo](https://stocksense-ai-3jlf.onrender.com)
 
 ### 4. EcoSort AI
 **AI-Powered Waste Classification & Circular Material Intelligence**
