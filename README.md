@@ -114,7 +114,7 @@ An AI-powered sustainability application designed to classify waste and provide 
 - Built an interactive **Streamlit** application.
 
 **Tech Stack:** `Python` · `PyTorch` · `MobileNetV2` · `Streamlit` · `Grad-CAM`  
-[📂 View Project](https://github.com/Nemo1506/ecosort-ai)
+[📂 View Project](https://github.com/Nemo1506/ecosort-ai) · [🌐 Live Demo](https://ecosort-ai-g11o.onrender.com)
 
 ### 5. TheImposterCheck
 **Multi-Modal AI Identity Verification & Digital Forensics**
